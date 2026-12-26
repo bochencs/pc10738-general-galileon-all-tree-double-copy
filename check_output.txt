@@ -1,0 +1,12 @@
+$ python3 check.py
+fundamental identity and omitted-slot tests 275
+sampled kernel size 128 rank 69 bilinear amplitude 999890632
+legs 7 trees 2730 residue 37827876
+legs 8 trees 38745 residue 671607687
+legs 9 trees 649705 residue 715503758
+
+$ python3 check_lorentz.py
+valence 3 checked all permutations of six conserved pairs and separate boosts
+valence 4 checked all permutations of six conserved pairs and separate boosts
+valence 5 checked all permutations of six conserved pairs and separate boosts
+quartic on-shell target 4, independent-color amplitude 1, bilinear reconstruction 4

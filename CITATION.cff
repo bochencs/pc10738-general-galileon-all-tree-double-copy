@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "An All-Tree Generalized Double Copy of the General Four-Dimensional Galileon (PC-10738)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc10738-general-galileon-all-tree-double-copy"
+license: CC-BY-4.0
