@@ -1,6 +1,10 @@
-# PC-010738. An all-tree generalized double copy of the general Galileon
+# PC-010738. Partial Result: All-Tree Generalized Double Copy for the General 4D Galileon via Substitution
 
 ## Result and scope
+
+**Relation to prior work and scope.** J. Mangan, A. Martinez, and J. Thomas (*Color Relations and Off-Shell Double-Copy for Towers of Theories*, `arXiv:2609.36604`, 29 September 2026), Section 4.2 (Eqs. (34), (46), (53), and (54)), already give an all-multiplicity off-shell double copy with Levi-Civita vertices that at $D = 4$ yields the quintic Galileon together with its kinetic term. Accordingly, the quintic-only case is credited to `arXiv:2609.36604`. What is added here is: (i) the simultaneous inclusion of arbitrary independent real cubic and quartic couplings alongside the quintic coupling ($g_2, g_3, g_4$) in a single local metric-algebra single-copy action and derivative-free two-color theory with bilinear on-shell amplitude reconstruction $M = a_L^T G a_R$, and (ii) the separately Lorentz-invariant complementary-minor variant and discrete integer-color $\mathbb{Z}^4$ torus variant in Appendix A, where spacetime Lorentz transformations act trivially on every color label.
+
+**Elementary substitution mechanism ($M(p) = A(p; p)$).** In the Jacobian-bracket construction below (and in the diagonalized complementary-minor basis of Appendix A), the target Galileon amplitude $M(p)$ equals the single-copy amplitude $A(p; q)$ evaluated at $q = p$, and color–kinematics duality follows directly by polynomial substitution $q_j = p_j$. Because a substitution construction of this form can be arranged for polynomial scalar vertices more generally, we present this explicitly as a **partial result** rather than a complete resolution of PC-10738.
 
 Use a metric algebra of functions with binary, ternary and quaternary
 Jacobian brackets. There is one independent conserved color label per
@@ -10,8 +14,7 @@ interaction vertices have respectively two, three and four derivatives.
 Replacing every color bracket by its kinematic counterpart gives the
 cubic, quartic and quintic Galileon with arbitrary real coefficients.
 
-This answers the alternative in the question allowing a different
-generalized double copy. The graphs have genuine contact vertices of
+The graphs have genuine contact vertices of
 valences three through five. Their decorations and sewing rules are fixed
 once for all multiplicities. The two copies can both be supplied as
 on-shell color-dressed amplitudes. Section 4 gives a bilinear formula
@@ -21,12 +24,12 @@ of the odd vertices.
 
 The choice of algebra matters. It is infinite dimensional. With all
 three interactions present, spacetime Lorentz transformations act also
-on the continuous color labels of the single copy. With just the quintic
+on the continuous color labels of the single copy (resolved in the separately Lorentz-invariant variant of Appendix A). With just the quintic
 interaction, independent proper Lorentz transformations of spacetime
 are a symmetry even at fixed colors. The target always has ordinary
 Lorentz invariance and one real scalar. This construction makes no
-claim about the nonlinear sigma model curvature conjecture of Helset,
-arXiv:2406.10955, or about a trivalent adjoint BCJ representation.
+claim about the geometric double-copy conjecture of Helset,
+`arXiv:2406.10955`, or about a trivalent adjoint BCJ representation.
 
 ## 1. One algebra on two independent sets of labels
 
@@ -167,9 +170,9 @@ The variables can be compared in fixed units for their two spaces.
 
 The copy rule and its result are
 \[
-             M(p)=\sum_i\frac{w_i}{d_i} N_i(p)N_i(p).              \tag{4}
+             M(p)=\sum_i\frac{w_i}{d_i} N_i(p)N_i(p)=A(p;p).              \tag{4}
 \]
-Thus the two kinematic factors use the metric \(e_A\) of the exterior
+Explicitly, $M(p)$ is the single-copy amplitude $A(p; q)$ evaluated at $q = p$, so both color–kinematics duality and the replacement rule follow directly by polynomial substitution $q_j = p_j$ (a structural feature shared by polynomial-substitution constructions for general scalar vertices). Thus the two kinematic factors use the metric \(e_A\) of the exterior
 power at each vertex and a common vertex coupling. A shift
 \(N_i\mapsto N_i+\Delta_i\) leaving the single-copy amplitude unchanged
 for all colors pairs to zero against the other dual copy, by applying
@@ -349,6 +352,7 @@ In the separately Lorentz-invariant construction above, both auxiliary spaces ma
 
 ## References
 
-- A. Helset, *Double copy for the general Galileon*, [arXiv:2406.10955](https://arxiv.org/abs/2406.10955) (2024).
-- T. Brauner et al., *Classical equations and flavor-kinematics replacements for scalar effective theories*, [arXiv:2505.15199](https://arxiv.org/abs/2505.15199) (2025).
-- Q. Cao, J. Han, and H. Zhu, *Finite-valency scalar formulations and double-copy structures*, [arXiv:2607.27345](https://arxiv.org/abs/2607.27345) (2026).
+- J. Mangan, A. Martinez, and J. Thomas, *Color Relations and Off-Shell Double-Copy for Towers of Theories*, [arXiv:2609.36604](https://arxiv.org/abs/2609.36604) (29 September 2026) — Section 4.2, Eqs. (34), (46), (53), and (54).
+- A. Helset, *A Double Copy of Geometry*, [arXiv:2406.10955](https://arxiv.org/abs/2406.10955) (16 June 2024).
+- T. Brauner, Y. Li, D. Roest, and T. Wang, *Geometric duality between effective field theories I: scattering amplitudes*, [arXiv:2505.15199](https://arxiv.org/abs/2505.15199) (21 May 2025).
+- Q. Cao, Z. Han, and F. Zhu, *NLSM amplitudes from a quartic two-derivative theory*, [arXiv:2607.27345](https://arxiv.org/abs/2607.27345) (29 July 2026).
